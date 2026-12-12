@@ -1,0 +1,32 @@
+Teclis & Aislinn: The Dragonship Expedition Fleet
+
+Ulthuan cannot stand alone forever.
+
+For centuries the High Elves have guarded the Vortex and defended their shores, believing that isolation would preserve their civilisation. But Teclis knows better. The world beyond Ulthuan is changing, and if Chaos, the Dark Elves, or the countless horrors of the wider world prevail, no ocean will be wide enough to protect the Asur.
+
+Across the seas sails another High Elf who understands this truth: Aislinn, the Sea Lord of Lothern, master of the Dragonship fleets.
+
+Where others see distant wars and foreign lands, Teclis sees the fragile balance of the world itself. Where others guard the coasts, Aislinn commands the waves. Together they form something rare among the Asur — an expeditionary force that does not wait for darkness to arrive, but sails out to meet it.
+
+This mod imagines an alliance between Teclis’s vision and Aislinn’s fleet, creating a roaming High Elf naval expedition dedicated to protecting the world beyond Ulthuan’s shores.
+
+From the depths of the oceans to the farthest sea lanes, the Dragonships now sail wherever the balance of the world demands.
+
+⸻
+
+This mod enhances Teclis’s campaign with naval-focused gameplay and part of Aislinn’s Dragonship mechanics.
+
+What the mod actually does:
+• Turn 1 Confederation with Aislinn
+• Dragonship Admirals available to recruit immediately
+• Dragonships gain passive growth each turn (similar to horde factions)
+• Teclis's faction generates Naval Supplies income each turn
+• Dragonships and Aislinn gain immunity to sea attrition (storms, reefs, deep sea)
+• Aislinn's three Sea lanes are usable by anyone
+• Tower of the Stars minor faction joins Teclis early in the campaign
+
+Should be compatible with other mods, including SFO.
+You need to own the Aislinn DLC.
+The mod cannot be added on an already existing campaign, it requires to be enabled from the start of one.
+
+Credits for the photo to: https://www.davidnashart.com/
