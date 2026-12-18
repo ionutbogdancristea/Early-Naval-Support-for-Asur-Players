@@ -1,0 +1,7 @@
+#character_skill_node_sets_tables;0;841965d7-7e66-4a46-b928-740d8a227c03
+agent_key	for_army	faction_key	key	subculture	for_navy	campaign_key	agent_subtype_key
+general	false	<none>	wh3_dlc27_skill_node_set_hef_dragonship_admiral_3	<none>	false	<none>	wh3_dlc27_hef_dragonship_captain_03
+general	false	<none>	wh3_dlc27_skill_node_set_hef_dragonship_admiral_4	<none>	false	<none>	wh3_dlc27_hef_dragonship_captain_04
+general	false	<none>	wh3_dlc27_skill_node_set_hef_dragonship_admiral_5	<none>	false	<none>	wh3_dlc27_hef_dragonship_captain_05
+general	false	<none>	wh3_dlc27_skill_node_set_hef_dragonship_admiral_2	<none>	false	<none>	wh3_dlc27_hef_dragonship_captain_02
+general	false	<none>	wh3_dlc27_skill_node_set_hef_dragonship_admiral_1	<none>	false	<none>	wh3_dlc27_hef_dragonship_captain_01

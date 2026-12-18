@@ -1,0 +1,6 @@
+#teleportation_networks_tables;0;17bf31db-9d6c-4983-be2f-0780d4d11286
+campaign	key	traveller_requirements	permitted_agents	travel_time
+wh3_main_combi	wh3_dlc27_aislinn_sea_lane_west	any	all_agents	0
+wh3_main_combi	wh3_dlc27_aislinn_sea_lane_south	any	all_agents	0
+wh3_main_combi	wh3_dlc27_aislinn_sea_lane_north	any	all_agents	0
+wh3_main_combi	wh3_dlc27_aislinn_sea_lane_east	any	all_agents	0

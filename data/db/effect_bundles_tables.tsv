@@ -1,4 +1,4 @@
+#effect_bundles_tables;4;4e107544-08d8-4201-a403-b2a4b33a60fc
 key	localised_description	localised_title	bundle_target	priority	ui_icon	is_global_effect	show_in_3d_space	owner_only
-#effect_bundles_tables;4;db/effect_bundles_tables/unlock_dragonships								
 unlock_dragonship_growth_bundle	+1 growth per turn	Dragonship Growth	force	0		false	false	true
 unlock_dragonship_sea_immunity_bundle			force	0	admiral.png	false	false	true

@@ -1,7 +1,0 @@
-key	agent_key	for_army	faction_key	subculture	for_navy	campaign_key	agent_subtype_key
-#character_skill_node_sets_tables;0;db/character_skill_node_sets_tables/unlock_dragonships							
-wh3_dlc27_skill_node_set_hef_dragonship_admiral_3	general	false			false		wh3_dlc27_hef_dragonship_captain_03
-wh3_dlc27_skill_node_set_hef_dragonship_admiral_4	general	false			false		wh3_dlc27_hef_dragonship_captain_04
-wh3_dlc27_skill_node_set_hef_dragonship_admiral_5	general	false			false		wh3_dlc27_hef_dragonship_captain_05
-wh3_dlc27_skill_node_set_hef_dragonship_admiral_2	general	false			false		wh3_dlc27_hef_dragonship_captain_02
-wh3_dlc27_skill_node_set_hef_dragonship_admiral_1	general	false			false		wh3_dlc27_hef_dragonship_captain_01
